@@ -1,0 +1,124 @@
+/* static/styles.css */
+
+body {
+    font-family: Arial, sans-serif;
+    /* Fundo preto */
+    background-color: #000000;
+    margin: 0;
+    padding: 0;
+    /* Texto branco */
+    color: #ffffff;
+}
+
+header {
+    /* Fundo do cabeçalho em preto */
+    background-color: #000000;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+}
+
+.back-link {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    text-decoration: none;
+    font-size: 1.2em;
+}
+
+h1, h2 {
+    /* Mudar a cor dos títulos para branco */
+    color: #ffffff;
+}
+
+main {
+    padding: 20px;
+    max-width: 960px;
+    margin: auto;
+}
+
+.team-list {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.team-card {
+    /* Fundo do cartão em um cinza escuro para contraste */
+    background-color: #1a1a1a;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    padding: 20px;
+    width: 250px;
+    transition: transform 0.3s;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+}
+
+.team-card a {
+    text-decoration: none;
+    /* Texto do link em branco */
+    color: #ffffff;
+}
+
+.team-logo {
+    width: 150px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.team-logo-large {
+    width: 200px;
+    height: auto;
+    display: block;
+    margin: 0 auto 20px auto;
+}
+
+.team-details {
+    /* Fundo dos detalhes em cinza escuro */
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    text-align: center;
+}
+
+.player-list {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+.player-list li {
+    /* Fundo dos itens da lista de jogadores em cinza mais claro */
+    background-color: #333333;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+}
+
+.player-number {
+    /* Mudar a cor de fundo do número do jogador para branco */
+    background-color: #ffffff;
+    /* Mudar a cor do texto do número para preto */
+    color: #000000;
+    font-weight: bold;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 15px;
+}
